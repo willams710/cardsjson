@@ -1,0 +1,25 @@
+[
+  { "id": 1, "name": "iPhone 14", "price": "12 000 000 so'm", "img": "https://via.placeholder.com/200" },
+  { "id": 2, "name": "Samsung S23", "price": "10 500 000 so'm", "img": "https://via.placeholder.com/200" },
+  { "id": 3, "name": "Xiaomi 13", "price": "8 000 000 so'm", "img": "https://via.placeholder.com/200" },
+  { "id": 4, "name": "Redmi Note 12", "price": "3 200 000 so'm", "img": "https://via.placeholder.com/200" },
+  { "id": 5, "name": "MacBook Air M1", "price": "14 500 000 so'm", "img": "https://via.placeholder.com/200" },
+
+  { "id": 6, "name": "HP Pavilion", "price": "9 000 000 so'm", "img": "https://via.placeholder.com/200" },
+  { "id": 7, "name": "Lenovo Legion", "price": "16 000 000 so'm", "img": "https://via.placeholder.com/200" },
+  { "id": 8, "name": "Asus TUF", "price": "13 800 000 so'm", "img": "https://via.placeholder.com/200" },
+  { "id": 9, "name": "Acer Nitro 5", "price": "12 900 000 so'm", "img": "https://via.placeholder.com/200" },
+  { "id": 10, "name": "Dell Inspiron", "price": "8 700 000 so'm", "img": "https://via.placeholder.com/200" },
+
+  { "id": 11, "name": "Apple Watch", "price": "4 500 000 so'm", "img": "https://via.placeholder.com/200" },
+  { "id": 12, "name": "Galaxy Watch", "price": "3 900 000 so'm", "img": "https://via.placeholder.com/200" },
+  { "id": 13, "name": "AirPods Pro", "price": "3 200 000 so'm", "img": "https://via.placeholder.com/200" },
+  { "id": 14, "name": "JBL Headphones", "price": "1 800 000 so'm", "img": "https://via.placeholder.com/200" },
+  { "id": 15, "name": "Sony WH-1000XM5", "price": "5 200 000 so'm", "img": "https://via.placeholder.com/200" },
+
+  { "id": 16, "name": "iPad Pro", "price": "11 000 000 so'm", "img": "https://via.placeholder.com/200" },
+  { "id": 17, "name": "Samsung Tab S8", "price": "9 300 000 so'm", "img": "https://via.placeholder.com/200" },
+  { "id": 18, "name": "Xiaomi Pad 6", "price": "4 900 000 so'm", "img": "https://via.placeholder.com/200" },
+  { "id": 19, "name": "Power Bank", "price": "450 000 so'm", "img": "https://via.placeholder.com/200" },
+  { "id": 20, "name": "USB Flash 64GB", "price": "120 000 so'm", "img": "https://via.placeholder.com/200" }
+]
